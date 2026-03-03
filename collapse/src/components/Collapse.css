@@ -1,0 +1,73 @@
+ .collapse {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  text-align: left;
+}
+
+.collapse__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition:
+    background 160ms ease-out,
+    transform 120ms ease-out,
+    box-shadow 160ms ease-out;
+  box-shadow:
+    0 10px 20px rgba(13, 110, 253, 0.3),
+    0 6px 10px rgba(102, 16, 242, 0.25);
+}
+
+.collapse__toggle:hover {
+  background: linear-gradient(135deg, #0b5ed7, #5a0ecf);
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 32px rgba(13, 110, 253, 0.38),
+    0 8px 18px rgba(102, 16, 242, 0.32);
+}
+
+.collapse__toggle:active {
+  transform: translateY(0);
+  box-shadow:
+    0 8px 16px rgba(13, 110, 253, 0.26),
+    0 4px 8px rgba(102, 16, 242, 0.22);
+}
+
+.collapse__toggle:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.collapse__body {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    max-height 260ms ease,
+    opacity 200ms ease,
+    transform 220ms ease;
+}
+
+.collapse__body--open {
+  max-height: 500px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.collapse__inner {
+  padding: 1rem 0.75rem 0;
+  border-radius: 1rem;
+  color: #90afce;
+}
+

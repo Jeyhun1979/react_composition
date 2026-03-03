@@ -1,0 +1,45 @@
+/* базовая обёртка */
+.app-container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  padding: 0.5rem 0;
+}
+
+.main-nav a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #fff;
+}
+
+.search-box {
+  margin: 1rem 0;
+}
+
+.main-content {
+  display: flex;
+  gap: 1rem;
+}
+
+.news-list {
+  flex: 2;
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+}
+
+.news-item {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar {
+  flex: 1;
+  border: 1px solid #ddd;
+  padding: 0.5rem;
+}

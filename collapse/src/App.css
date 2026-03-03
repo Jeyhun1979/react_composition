@@ -1,0 +1,39 @@
+ .page {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  background: radial-gradient(circle at top left, #0d6efd1c, transparent 55%),
+    radial-gradient(circle at bottom right, #6610f21f, transparent 55%);
+}
+
+.page__section {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.page__section--secondary {
+  margin-top: 2.5rem;
+}
+
+.page__title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 2.4vw, 2.6rem);
+  letter-spacing: 0.04em;
+}
+
+.page__subtitle {
+  margin: 0 0 1.75rem;
+  color: #6c757d;
+  font-size: 0.98rem;
+}
+
+.page__list {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+  color: #343a40;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
